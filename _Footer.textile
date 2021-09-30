@@ -24,3 +24,18 @@ Agenda:
 •    Gave a demo on the current Github repository. 
 
 Meeting duration: 30 minutes
+
+-------------------------------------
+
+Meeting 3
+Date/time: Sept 29, 2021, 10:00 PM
+Attendees: All team members.
+Agenda:
+• Discuss preparations for Sprint 1 - check GitHub repository to make sure all tasks completed
+• Go through Sprint Log to prepare issues in GitHub for Sprint 2
+• Post issues on GitHub - Nico
+• Go through each story in the Sprint Log to discuss the difficulty level & #of hours it will take to implement a story
+• Discuss the number of hours it will take for each task and assign them to the issues on GitHub
+• Link the tasks to the user stories on GitHub
+
+Meeting duration: 1h30min
