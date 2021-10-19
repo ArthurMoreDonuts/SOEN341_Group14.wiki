@@ -50,3 +50,5 @@ Agenda:
 • Updated the issues and stories on GitHub - Minelle
 • Discussed on how to proceed with the linking between the back-end and the front-end
 • Started planning for the end of sprint 2 and the start of sprint 3
+
+Meeting duration: 30min
