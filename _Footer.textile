@@ -39,3 +39,14 @@ Agenda:
 • Link the tasks to the user stories on GitHub
 
 Meeting duration: 1h30min
+
+-------------------------------------
+
+Meeting 4
+Date/time: Oct 18, 2021, 10:00 PM
+Attendees: All team members.
+Agenda:
+• Discussed what both teams did (back-end & front-end)
+• Updated the issues and stories on GitHub - Minelle
+• Discussed on how to proceed with the linking between the back-end and the front-end
+• Started planning for the end of sprint 2 and the start of sprint 3
