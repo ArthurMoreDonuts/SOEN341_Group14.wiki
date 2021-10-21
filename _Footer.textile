@@ -52,3 +52,15 @@ Agenda:
 • Started planning for the end of sprint 2 and the start of sprint 3
 
 Meeting duration: 30min
+
+-------------------------------------
+
+Meeting 5
+Date/Time: Oct 20, 2021, 10:00 PM
+Attendees: All team members.
+Agenda:
+• Organizing issues for sprint 3
+• Final checks on sprint 2
+• Creating assignees for every task written
+• Creating new issues that we did not think of during Sprint1
+• Going over every task we created for Sprint2 to see if they were completed 
