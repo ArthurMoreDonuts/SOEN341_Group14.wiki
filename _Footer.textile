@@ -64,3 +64,5 @@ Agenda:
 • Creating assignees for every task written
 • Creating new issues that we did not think of during Sprint1
 • Going over every task we created for Sprint2 to see if they were completed 
+
+Meeting duration: 
