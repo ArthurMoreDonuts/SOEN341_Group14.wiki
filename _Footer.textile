@@ -43,6 +43,23 @@ Meeting duration: 1h30min
 -------------------------------------
 
 Meeting 4
+Date/time: Oct 12, 2021, 10:00 PM
+Attendees: All team members.
+Agenda:
+• Separate the tasks that each individual needs to do for Sprint 2
+• Have a initial functionality for the tutorial for aid
+• Work on the database this weekend
+• Have the user login working
+• Have the registration working
+• Put the  Sprint Log on Github
+• Make sure that the code gets reviewed before merging it to the main
+• Do additional research on the UI for multiple pages and how they transition into each other
+
+Meeting duration: 45min
+
+-------------------------------------
+
+Meeting 5
 Date/time: Oct 18, 2021, 10:00 PM
 Attendees: All team members.
 Agenda:
@@ -55,7 +72,7 @@ Meeting duration: 30min
 
 -------------------------------------
 
-Meeting 5
+Meeting 6
 Date/Time: Oct 20, 2021, 10:00 PM
 Attendees: All team members.
 Agenda:
