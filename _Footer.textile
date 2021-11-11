@@ -83,3 +83,29 @@ Agenda:
 • Going over every task we created for Sprint2 to see if they were completed 
 
 Meeting duration: 1h15min
+
+-------------------------------------
+
+Meeting 7
+Date/Time: Nov 9, 2021, 10:00 PM
+Attendees: All team members.
+Agenda:
+• Planning for what to be done
+• Assigning some work
+• Scheduled for the upcoming meeting 
+
+Meeting duration: 1h
+
+-------------------------------------
+
+Meeting 8
+Date/Time: Nov 10, 2021, 10:00 PM
+Attendees: All team members.
+Agenda:
+• Closed all of the issues that we finished on Git
+• Reviewed all of the code to see it works on each machine
+• Made the Architecture Diagram (Block Diagram)
+• Reviewed what was done for sprint 3
+• Reviewed the tasks that needs to be done for sprint 4
+
+Meeting duration: 2h
