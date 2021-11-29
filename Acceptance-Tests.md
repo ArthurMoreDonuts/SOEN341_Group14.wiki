@@ -1,0 +1,30 @@
+**User login:**
+
+Sign Up:
+1.	User clicks sign up button in navbar
+2.	User enters new username, email and password
+3.	*If username not taken display ‘registration successful’
+4.	User can now successfully log in
+
+5.	*If username or e-mail taken display ‘Username/Email taken’
+6.	User reenters new username email and password
+7.	Go to step 3
+
+Login:
+1.	User clicks ‘Login’ button in the navigation bar at the top of the page
+2.	User enters username and password
+3.	*If username and password match/exist display login successful
+4.	User clicks ‘ok’ button
+5.	User is logged into account and is now presented with a sign out button
+
+6.	*If username and password don’t match/exist 
+7.	display ‘login failed!’
+8.	Go to step 2
+
+
+Profile Page:
+1.	User clicks profile page
+2.	*If user is logged in
+3.	User is directed to profile page 
+4.	Profile page displays a list of user’s questions or ‘No questions’ if user has not asked any
+5.	Profile page displays a list user’s answers or ‘No answers’ if user has not asked any
