@@ -95,12 +95,12 @@
 2.	User is redirected to page which displays the selected question along with a text box under to post new answer
 3.	User enters the answer in the text box and clicks 'post' button and sees 'Answer Posted!' on the screen 
 4.	Posted answer is now displayed in list of answers under the specific question
-5.	*If user is logged in the question will also be displayed on Profile Page
+5.	*If user is logged in the answer to the question will also be displayed on Profile Page
 
 
 </br>
 
-6.	*If user not logged in, question is posted by 'Anonymous' under the specific question
+6.	*If user not logged in, the answer to the question is posted by 'Anonymous' under the specific question
 
 ## Story 6: Evaluate the answer received
 
