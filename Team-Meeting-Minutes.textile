@@ -109,3 +109,16 @@ Agenda:
 • Reviewed the tasks that needs to be done for sprint 4
 
 Meeting duration: 2h
+
+-------------------------------------
+
+Meeting 9
+Date/Time: Dec 1, 2021, 10:00 PM
+Attendees: All team members.
+Agenda:
+• Went over final clean up for sprint 4
+• Setting up test APIs
+• Writing and finalizing acceptance tests
+• Cleaning up smelly code
+
+Meeting duration: 2h
